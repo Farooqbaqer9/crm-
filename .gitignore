@@ -1,0 +1,25 @@
+﻿# Build results
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Environment & Secrets
+appsettings.*.json
+appsettings.*.development.json
+.env
+
+# Dependencies
+node_modules/
+packages/
+
+# OS
+.DS_Store
+Thumbs.db
